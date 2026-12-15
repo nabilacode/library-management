@@ -40,8 +40,8 @@ Data di folder `STORAGE/` hanyalah data contoh (bukan data pribadi).
 | Peran | Username | Password |
 |---|---|---|
 | Admin | admin | admin123 |
-| Anggota | budi | budi123 |
-| Anggota | siti | siti123 |
+| Anggota | selena| pbkdf2$0c5b870fd4d1568fd766c112b73c6dfb$3411be53219c74e07bd0681d30fbcb31d7185e429e2b07e71bb31ab9b08b9189 |
+| Anggota | bliyaw | 1234567 |
 
 ## Struktur proyek
 
