@@ -66,5 +66,6 @@ Class `PenyimpananJSON` membaca dan menulis berkas JSON. Class `Perpustakaan` me
 
 ## Anggota kelompok
 
-- Finanda Susita (NIM)
-- Nama 2 (NIM)
+-	Finanda Susita (F1E325003)
+-	Fransisco Anggraino (F1E3264)
+-	Nabila Lidyan Nisa ( F1E325037) 
