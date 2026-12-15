@@ -1,16 +1,6 @@
 [
     {
         "id_anggota": "A001",
-        "nama": "selena",
-        "alamat": "mandalo",
-        "no_telepon": "08973323276",
-        "username": "selena18",
-        "password_hash": "pbkdf2$0c5b870fd4d1568fd766c112b73c6dfb$3411be53219c74e07bd0681d30fbcb31d7185e429e2b07e71bb31ab9b08b9189",
-        "tanggal_daftar": "2026-12-04",
-        "status": "aktif"
-    },
-    {
-        "id_anggota": "A003",
         "nama": "Nabila",
         "alamat": "jln sruai",
         "no_telepon": "92701741",
