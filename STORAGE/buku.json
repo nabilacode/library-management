@@ -1,0 +1,29 @@
+[
+    {
+        "id_buku": "B001",
+        "judul": "Laskar Pelangi",
+        "penulis": "Andrea Hirata",
+        "penerbit": "Bentang Pustaka",
+        "tahun_terbit": 2005,
+        "stok": 3,
+        "kategori": "Lainnya"
+    },
+    {
+        "id_buku": "B002",
+        "judul": "Bumi Manusia",
+        "penulis": "Pramoedya Ananta Toer",
+        "penerbit": "Lentera Dipantara",
+        "tahun_terbit": 1980,
+        "stok": 3,
+        "kategori": "Lainnya"
+    },
+    {
+        "id_buku": "B003",
+        "judul": "Negeri 5 Menara",
+        "penulis": "Ahmad Fuadi",
+        "penerbit": "Gramedia Pustaka Utama",
+        "tahun_terbit": 2009,
+        "stok": 4,
+        "kategori": "Lainnya"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "id_anggota": "A001",
+        "nama": "selena",
+        "alamat": "mandalo",
+        "no_telepon": "08973323276",
+        "username": "selena18",
+        "password_hash": "pbkdf2$0c5b870fd4d1568fd766c112b73c6dfb$3411be53219c74e07bd0681d30fbcb31d7185e429e2b07e71bb31ab9b08b9189",
+        "tanggal_daftar": "2026-12-04",
+        "status": "aktif"
+    },
+    {
+        "id_anggota": "A003",
+        "nama": "Nabila",
+        "alamat": "jln sruai",
+        "no_telepon": "92701741",
+        "username": "bliyaw",
+        "password_hash": "pbkdf2$646e820d0d2b073f27cac85cf49f0c73$e9fb58eccee263301d1daf7ce2aae4205a8ac1195daf72cbee03f5b4220abed1",
+        "tanggal_daftar": "2026-12-09",
+        "status": "aktif"
+    }
+]
